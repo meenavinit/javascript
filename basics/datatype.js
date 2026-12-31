@@ -1,3 +1,3 @@
 console.log(typeof null);
 
-log(typeof undefined);
+console.log(typeof undefined);
