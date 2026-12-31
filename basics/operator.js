@@ -1,4 +1,4 @@
-let score = "" // string
+let score = "100" // string
 console.log(score)
 
 console.log(typeof score)
