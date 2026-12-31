@@ -1,0 +1,9 @@
+let score = "" // string
+console.log(score)
+
+console.log(typeof score)
+
+let value = Boolean(score)// conversion operator 
+
+console.log(value)
+
